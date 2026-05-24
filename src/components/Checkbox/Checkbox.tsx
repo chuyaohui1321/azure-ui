@@ -28,6 +28,7 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(
       checked: controlledChecked,
       defaultChecked = false,
       onChange,
+      onCheckedChange,
       disabled = false,
       label,
       size = 'md',
@@ -54,6 +55,7 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(
         setInternalChecked(newChecked)
       }
       onChange?.(newChecked)
+      onCheckedChange?.(newChecked)
     }
 
     return (

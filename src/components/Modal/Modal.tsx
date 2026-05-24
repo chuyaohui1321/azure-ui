@@ -86,3 +86,51 @@ export function Modal({
     </div>
   )
 }
+
+export function ModalOverlay({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <div className={cn("fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm", className)}>
+      {children}
+    </div>
+  )
+}
+
+export function ModalHeader({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <div className={cn("flex items-center justify-between p-4 border-b border-azure-100", className)}>
+      {children}
+    </div>
+  )
+}
+
+export function ModalTitle({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <h3 className={cn("text-lg font-semibold text-gray-900", className)}>
+      {children}
+    </h3>
+  )
+}
+
+export function ModalDescription({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <p className={cn("text-sm text-gray-500", className)}>
+      {children}
+    </p>
+  )
+}
+
+export function ModalContent({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <div className={cn("p-4", className)}>
+      {children}
+    </div>
+  )
+}
+
+export function ModalFooter({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <div className={cn("flex items-center justify-end gap-2 p-4 border-t border-azure-100", className)}>
+      {children}
+    </div>
+  )
+}

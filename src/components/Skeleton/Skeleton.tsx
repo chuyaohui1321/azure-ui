@@ -37,3 +37,15 @@ export function Skeleton({
     </div>
   )
 }
+
+export function SkeletonText({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
+  return <Skeleton variant="text" className={className} {...props} />
+}
+
+export function SkeletonCircle({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
+  return <Skeleton variant="circle" className={className} {...props} />
+}
+
+export function SkeletonRectangle({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
+  return <Skeleton variant="rectangle" className={className} {...props} />
+}

@@ -128,3 +128,31 @@ export const Table = forwardRef<HTMLTableElement, TableProps>(
 )
 
 Table.displayName = 'Table'
+
+export function TableHeader({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <thead className={cn('bg-azure-50', className)}>{children}</thead>
+}
+
+export function TableBody({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <tbody className={cn('', className)}>{children}</tbody>
+}
+
+export function TableRow({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <tr className={cn('hover:bg-azure-50 transition-colors', className)}>{children}</tr>
+}
+
+export function TableHead({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <th className={cn('px-4 py-3 text-left text-sm font-semibold text-azure-900 border-b border-azure-200', className)}>{children}</th>
+}
+
+export function TableCell({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <td className={cn('px-4 py-3 text-sm text-gray-700 border-b border-azure-100', className)}>{children}</td>
+}
+
+export function TableCaption({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <caption className={cn('mt-2 text-sm text-gray-500', className)}>{children}</caption>
+}
+
+export function TableFooter({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <tfoot className={cn('bg-azure-50', className)}>{children}</tfoot>
+}

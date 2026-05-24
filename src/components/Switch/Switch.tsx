@@ -27,6 +27,7 @@ export const Switch = forwardRef<HTMLInputElement, SwitchProps>(
       checked: controlledChecked,
       defaultChecked = false,
       onChange,
+      onCheckedChange,
       disabled = false,
       label,
       size = 'md',
@@ -45,6 +46,7 @@ export const Switch = forwardRef<HTMLInputElement, SwitchProps>(
         setChecked(newChecked)
       }
       onChange?.(newChecked)
+      onCheckedChange?.(newChecked)
     }
 
     return (

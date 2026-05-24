@@ -81,3 +81,27 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(
 )
 
 Select.displayName = 'Select'
+
+export function SelectTrigger({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <div className={cn('relative', className)}>{children}</div>
+}
+
+export function SelectValue({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <span className={cn('', className)}>{children}</span>
+}
+
+export function SelectContent({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <div className={cn('absolute z-50 mt-1 w-full bg-white border border-azure-200 rounded-lg shadow-lg', className)}>{children}</div>
+}
+
+export function SelectItem({ children, className, value }: { children: React.ReactNode; className?: string; value: string }) {
+  return <div className={cn('px-4 py-2 cursor-pointer hover:bg-azure-50 transition-colors', className)} data-value={value}>{children}</div>
+}
+
+export function SelectLabel({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <div className={cn('px-4 py-2 text-xs font-semibold text-azure-600 uppercase', className)}>{children}</div>
+}
+
+export function SelectGroup({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <div className={cn('', className)}>{children}</div>
+}

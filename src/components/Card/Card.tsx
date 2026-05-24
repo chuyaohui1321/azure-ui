@@ -67,3 +67,23 @@ export function CardFooter({ children, className }: { children: React.ReactNode;
     </div>
   )
 }
+
+export function CardTitle({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <h3 className={cn('text-lg font-semibold text-azure-900', className)}>
+      {children}
+    </h3>
+  )
+}
+
+export function CardDescription({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <p className={cn('text-sm text-azure-600', className)}>
+      {children}
+    </p>
+  )
+}
+
+export function CardContent({ children, className }: { children: React.ReactNode; className?: string }) {
+  return <div className={cn('', className)}>{children}</div>
+}
